@@ -17,6 +17,9 @@
   "integration_type": "device",
   "iot_class": "calculated",
   "issue_tracker": "https://github.com/zubir2k/homeassistant-gasrenew/issues",
+  "loggers": [
+    "custom_components.gas_renew"
+  ],
   "quality_scale": "silver",
   "requirements": [],
   "version": "1.2.8"

@@ -240,6 +240,12 @@ A Renew pressed less than 7 days after the previous one isn't used for learning.
 - Weight + running sensors together, to measure true kg per burner-hour.
 - Renew with a known remaining kg for a part-used cylinder.
 
+## 🗑️ Removal
+
+1. Go to **Settings > Devices & services**, select **Gas Renew**, open the three-dot menu on the entry, and click **Delete**.
+2. Open **HACS** (or **Settings > Marketplace** on HA 2026.11+), find **Gas Renew**, and select **Remove**.
+3. Restart Home Assistant.
+
 ## Join us
 
 [Home Assistant Malaysia](https://www.facebook.com/groups/homeassistantmalaysia)

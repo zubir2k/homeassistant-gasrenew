@@ -91,6 +91,19 @@ async def async_setup_entry(
 
 class GasRenewSensor(GasRenewEntity, SensorEntity):
     entity_description: GasRenewSensorDescription
+    _unrecorded_attributes = frozenset(
+        {
+            "history",
+            "renew_entity",
+            "percentage",
+            "remaining_kg",
+            "days_in_use",
+            "days_left",
+            "daily_usage_m3",
+            "runtime_hours",
+            "scale_kg",
+        }
+    )
 
     def __init__(self, tank: GasTank, description: GasRenewSensorDescription) -> None:
         super().__init__(tank, description.key)

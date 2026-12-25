@@ -1,10 +1,10 @@
 # 🔥 Gas Renew
-[![GitHub Repo stars](https://img.shields.io/github/stars/zubir2k/homeassistant-gasrenew?style=social)](https://github.com/zubir2k/homeassistant-gasrenew/stargazers)
-[![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://github.com/hacs/default)
-[![hacs_badge](https://img.shields.io/badge/HACS-Integration-41BDF5.svg)](https://github.com/hacs/integration)
-![GitHub all releases](https://img.shields.io/badge/dynamic/json?color=41BDF5&logo=home-assistant&label=Download%20Count&suffix=%20installs&cacheSeconds=15600&url=https://analytics.home-assistant.io/custom_integrations.json&query=$.gas_renew.total)
-[![Buy](https://img.shields.io/badge/Belanja-Coffee-yellow.svg)](https://zubirco.de/buymecoffee)
-[![GitHub Release](https://img.shields.io/github/release/zubir2k/homeassistant-gasrenew.svg)](https://github.com/zubir2k/homeassistant-gasrenew/releases/)
+[![GitHub Repo stars](https://raw.githubusercontent.com/zubir2k/homeassistant-gasrenew/badges/stars.svg)](https://github.com/zubir2k/homeassistant-gasrenew/stargazers)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-gasrenew/badges/hacs-default.svg)](https://github.com/hacs/default)
+[![hacs_badge](https://raw.githubusercontent.com/zubir2k/homeassistant-gasrenew/badges/hacs-integration.svg)](https://github.com/hacs/integration)
+[![Download Count](https://raw.githubusercontent.com/zubir2k/homeassistant-gasrenew/badges/installs.svg)](https://analytics.home-assistant.io/)
+[![Buy](https://raw.githubusercontent.com/zubir2k/homeassistant-gasrenew/badges/belanja-coffee.svg)](https://zubirco.de/buymecoffee)
+[![GitHub Release](https://raw.githubusercontent.com/zubir2k/homeassistant-gasrenew/badges/release.svg)](https://github.com/zubir2k/homeassistant-gasrenew/releases/)
 
 Track how much LPG is left in your cylinder (tong gas). Out of the box it estimates from the days since you last changed it, so no scale or sensor is needed. If you have one, it can count gas only while you're cooking (running sensors) or read it from a scale under the cylinder (weight sensor). Press **Renew** when you fit a new cylinder, and the integration learns how long your cylinders really last.
 
